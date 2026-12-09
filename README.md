@@ -1,12 +1,14 @@
 - 👋 Hi, I’m @PVER-Programz
 - 👀 I’m interested in ... Android development and Android Debugging (ADB). 
-- 🌱 I’m currently learning ... Kotlin and Java
+- 🌱 I’m currently learning ... Electronics engineering in VLSI.
 - 🌲 I have mastered ... Python 
-- 🤝🏼 I’m looking to collaborate on ... Full-stack Development
+- 🤝🏼 I’m looking to collaborate on ... IoT Development
 - 💞 Obsessed with software development since... 2018
-- 📫 How to reach me ... I'm sorry you can't. I'm always busy. <br>
+- 📫 How to reach me ... I'm sorry you can't, I'm always busy. Jk use my linkedin. <br>
 
-<img src="https://img.logo.dev/linkedin.com?token=live_6a1a28fd-6420-4492-aeb0-b297461d9de2&size=128&retina=true&format=png" alt="Project Screenshot" width="25" /> https://www.linkedin.com/in/pver-pramod/
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pver-pramod/)
+&nbsp;
+[![Resume](https://img.shields.io/badge/Resume-PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://raw.githubusercontent.com/PVER-Programz/PVER-Programz/refs/heads/main/Pramod_resume.pdf)
 
 <!---
 PVER-Programz/PVER-Programz is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
